@@ -10,7 +10,7 @@
 
 A comprehensive collection of Transformer architectures implemented from scratch in PyTorch — from **"Attention Is All You Need"** to modern LLMs.
 
-> **Note:** Specialized deep-dive into Attention-based architectures. For RNNs/CNNs, see [deep-learning-models](https://github.com/chizkidd/deep-learning-models).
+> **Note:** Specialized deep-dive into Attention-based architectures. For RNNs/CNNs/sequence models, see [deep-learning-models](https://github.com/chizkidd/deep-learning-models).
 
 ## Why this repository?
 First-principles implementations focusing on technical training details:
